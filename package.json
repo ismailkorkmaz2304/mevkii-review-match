@@ -1,0 +1,21 @@
+{
+  "name": "mevkii-review-match",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone review-matching helper extracted from Mevkii: match a Google review to an employee click-out within a time window. The match is an estimate, not proof.",
+  "type": "module",
+  "license": "MIT",
+  "author": "İsmail Korkmaz",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "demo": "node src/demo.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
